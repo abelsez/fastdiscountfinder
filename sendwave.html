@@ -199,28 +199,27 @@
             padding: 1px 8px;
             border-radius: 20px;
         }
-        .payment-option .badge-hold {
-            background: #fff3cd;
-            color: #856404;
+        .payment-option.stripe-option {
+            border: 2px solid #1a6cff;
+            background: #f4f8ff;
+            font-weight: 600;
+        }
+        .payment-option.stripe-option:hover {
+            background: #eaf2ff;
+        }
+        .payment-option .badge-recommended-tag {
+            background: #1a6cff;
+            color: #ffffff;
             font-size: 10px;
             font-weight: 700;
-            padding: 1px 8px;
+            padding: 2px 8px;
             border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
         }
         .payment-option .arrow {
             color: #1a6cff;
             font-weight: 300;
-        }
-
-        .gift-card-note {
-            font-size: 11px;
-            color: #4a5a7a;
-            margin-top: 4px;
-            text-align: center;
-            line-height: 1.5;
-        }
-        .gift-card-note strong {
-            color: #0a1a2e;
         }
 
         .features {
@@ -297,9 +296,8 @@
         </p>
 
         <div class="speed-note">
-            ⚡ <strong>Sendwave, Crypto &amp; Gift Cards are INSTANT</strong> – we start working immediately.<br />
-            💳 Card payments take some time to reflect – so card is slower.<br />
-            💸 <a href="/sendwave-pay.html" style="color:#0055aa;font-weight:700;">Prefer Sendwave (M-PESA)? See how to pay ($55 / $99) →</a>
+            ⚡ <strong>Instant Checkout via Card (Stripe)</strong> — 100% secure, automated &amp; activated immediately.<br />
+            ₿ <strong>Crypto (NOWPayments)</strong> also accepted for instant zero-fee settlement.
         </div>
 
         <!-- Plan Cards -->
@@ -316,32 +314,17 @@
                 </ul>
 
                 <div class="payment-options">
-                    <h2><strong>Click any to Order below.</strong></h2>
+                    <h2><strong>Click to Order:</strong></h2>
+                    <a href="https://buy.stripe.com/9B6fZhdBs7R85U8cTtg360b" target="_blank" rel="noopener noreferrer" class="payment-option stripe-option">
+                        <span class="label">💳 Pay with Card (Stripe)</span>
+                        <span class="badge-recommended-tag">Fastest · Instant</span>
+                        <span class="arrow">→</span>
+                    </a>
                     <a href="https://nowpayments.io/payment/?iid=5113588265" target="_blank" rel="noopener noreferrer" class="payment-option">
                         <span class="label">₿ Crypto (NOWPayments)</span>
                         <span class="badge-instant">Instant</span>
                         <span class="arrow">→</span>
                     </a>
-                    <a href="/sendwave-pay.html?plan=edu" class="payment-option">
-                        <span class="label">💸 Sendwave ($55 · M-PESA)</span>
-                        <span class="badge-instant">Instant</span>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="https://tinyurl.com/EDUOnly45" target="_blank" rel="noopener noreferrer" class="payment-option">
-                        <span class="label">🎁 Gift Card ($45 USDT)</span>
-                        <span class="badge-instant">Instant</span>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="https://buy.stripe.com/9B6fZhdBs7R85U8cTtg360b" target="_blank" rel="noopener noreferrer" class="payment-option">
-                        <span class="label">💳 Stripe</span>
-                        <span class="badge-hold">Takes time to reflect</span>
-                        <span class="arrow">→</span>
-                    </a>
-                </div>
-                <div class="gift-card-note">
-                    🎯 <strong>We absorb fees</strong> – you pay $45 for a $55 plan.<br />
-                    Buy the gift card with <strong>PayPal or any payment method</strong> (full anonymity),<br />
-                    then send the code to us via <strong>email or WhatsApp</strong> – we start instantly.
                 </div>
             </div>
 
@@ -358,32 +341,17 @@
                 <span class="badge-recommended">✅ Most Popular</span>
 
                 <div class="payment-options">
-                    <h2><strong>Click any to Order below.</strong></h2>
+                    <h2><strong>Click to Order:</strong></h2>
+                    <a href="https://buy.stripe.com/5kQ28r9lc5J06Yc5r1g360c" target="_blank" rel="noopener noreferrer" class="payment-option stripe-option">
+                        <span class="label">💳 Pay with Card (Stripe)</span>
+                        <span class="badge-recommended-tag">Fastest · Instant</span>
+                        <span class="arrow">→</span>
+                    </a>
                     <a href="https://nowpayments.io/payment/?iid=5509119084" target="_blank" rel="noopener noreferrer" class="payment-option">
                         <span class="label">₿ Crypto (NOWPayments)</span>
                         <span class="badge-instant">Instant</span>
                         <span class="arrow">→</span>
                     </a>
-                    <a href="/sendwave-pay.html?plan=sheerid" class="payment-option">
-                        <span class="label">💸 Sendwave ($99 · M-PESA)</span>
-                        <span class="badge-instant">Instant</span>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="https://tinyurl.com/sheerID80" target="_blank" rel="noopener noreferrer" class="payment-option">
-                        <span class="label">🎁 Gift Card ($80 USDT)</span>
-                        <span class="badge-instant">Instant</span>
-                        <span class="arrow">→</span>
-                    </a>
-                    <a href="https://buy.stripe.com/5kQ28r9lc5J06Yc5r1g360c" target="_blank" rel="noopener noreferrer" class="payment-option">
-                        <span class="label">💳 Stripe</span>
-                        <span class="badge-hold">Takes time to reflect</span>
-                        <span class="arrow">→</span>
-                    </a>
-                </div>
-                <div class="gift-card-note">
-                    🎯 <strong>We absorb fees</strong> – you pay $80 for a $99 plan.<br />
-                    Buy the gift card with <strong>PayPal or any payment method</strong> (full anonymity),<br />
-                    then send the code to us via <strong>email or WhatsApp</strong> – we start instantly.
                 </div>
             </div>
         </div>
@@ -397,12 +365,10 @@
         </div>
 
         <div class="footer">
-            <div class="secure"><span>🔒</span> Secure checkout</div>
+            <div class="secure"><span>🔒</span> 256-Bit SSL Encrypted Checkout</div>
             <div class="trust">
-                <span>💸 Sendwave (M-PESA)</span>
-                <span>💳 Stripe</span>
-                <span>₿ Crypto</span>
-                <span>🎁 Gift Card</span>
+                <span>💳 Stripe (Credit / Debit Card)</span>
+                <span>₿ Crypto (NOWPayments)</span>
             </div>
         </div>
 
@@ -414,7 +380,7 @@
         </div>
 
         <div class="footnote">
-            💡 For gift card payments, send the code to us directly after purchase.
+            ⚡ Orders placed via Stripe or NOWPayments begin processing automatically upon confirmation.
         </div>
 
     </div>
